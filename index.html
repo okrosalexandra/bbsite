@@ -31,7 +31,7 @@
           bt.addEventListener('click',function(){set(!hd.classList.contains('open'));});
           hd.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
           addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});
-          addEventListener('resize',function(){if(innerWidth>1199)set(false);});
+          addEventListener('resize',function(){if(innerWidth>1023)set(false);});
         })();
         /* glass stickers: pointer + scroll parallax */
         (function(){
